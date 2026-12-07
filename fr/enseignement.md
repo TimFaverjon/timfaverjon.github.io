@@ -7,11 +7,9 @@ lang: "fr"
 
 <div style="text-align: justify"> 
 
-<p> Toutes les ressources des cours donnés actuellement ou par le passé sont à votre disposition, par ordre du plus récent au plus ancien, sur cette page. </p>
+<p> Les ressources des cours donnés actuellement ou par le passé sont à votre disposition, par ordre du plus récent au plus ancien, sur cette page. </p>
 
 <p> Pour toute question relative à un de ces cours ou si vous souhaitez réutiliser ces ressources, n'hésitez pas à <a href = "/fr/contact">m'envoyer un mail</a>. </p>
-
-<p> Pour le moment, les ressources des cours suivants sont en cours de publication : </p>
 
 </div>
 
@@ -38,7 +36,7 @@ lang: "fr"
 ---
 
 ## Culture Numérique — *Français*
-### Sciences Po — Campus de Poitiers
+### Sciences Po — Campus de Poitiers/Reims
 ### 2023—2024
 
 <div style="text-align: justify"> 

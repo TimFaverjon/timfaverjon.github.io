@@ -13,7 +13,23 @@ lang: "en"
 
 </div>
 
-### Astract 
+### Poster
+
+<object
+  data="{{ '/en/research/CIVICA_research_conference_2023_Tim_Faverjon_Poster.pdf' | relative_url }}"
+  type="application/pdf"
+  width="100%"
+  height="600"
+>
+  <p>
+    The PDF cannot be displayed in this browser.
+    <a href="{{ '/en/research/CIVICA_research_conference_2023_Tim_Faverjon_Poster.pdf' | relative_url }}">
+      Open the poster
+    </a>
+  </p>
+</object>
+
+### Abstract
 
 <div style="text-align: justify">
 
@@ -25,10 +41,8 @@ lang: "en"
 
 </div>
 
-### Ressources
+### Resources
 
-* This work is part of the research project <a href = "https://medialab.sciencespo.fr/activites/ai-political-machine/">AI political machines</a> and part of the first year of work for my PhD thesis : *The socio-political lives of AI systems - An investigation into how socio-demographic features and political attitudes guide the algorithms in social medias*.
-* <a href = "CIVICA research conference 2023 - Tim Faverjon - Poster.pdf">Here</a> you can find the pdf version of my poster.
-* My work is now under review, I will update this page as soon as it's been reviewed !
-* Follow me on my <a href = "en/contact">social media</a> if you want to be updated...
+* This work is part of the <a href="https://medialab.sciencespo.fr/activites/ai-political-machine/">AI Political Machines</a> research project and of the first year of my PhD thesis: *The socio-political lives of AI systems: an investigation into how socio-demographic features and political attitudes guide algorithms in social media*.
+* <a href="CIVICA_research_conference_2023_Tim_Faverjon_Poster.pdf">Poster PDF</a>.
 

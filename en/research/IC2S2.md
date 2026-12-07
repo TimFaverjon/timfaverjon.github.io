@@ -13,7 +13,35 @@ lang: "en"
 
 </div>
 
-* <a href = "Poster IC2S2 copenhagen - Tim Faverjon.pdf">Here</a> you can find the pdf version of my poster.
-* My work is now under review, I will update this page as soon as it's been reviewed !
-* Follow me on my <a href = "en/contact">social media</a> if you want to be updated...
+### Poster
+
+<object
+  data="{{ '/en/research/Poster_IC2S2_copenhagen_Tim_Faverjon.pdf' | relative_url }}"
+  type="application/pdf"
+  width="100%"
+  height="600"
+>
+  <p>
+    The PDF cannot be displayed in this browser.
+    <a href="{{ '/en/research/Poster_IC2S2_copenhagen_Tim_Faverjon.pdf' | relative_url }}">
+      Open the poster
+    </a>
+  </p>
+</object>
+
+### Detailed abstract
+
+<object
+  data="{{ '/en/research/Abstract_%20Tim_Faverjon_2023_IC2S2_copenaghen.pdf' | relative_url }}"
+  type="application/pdf"
+  width="100%"
+  height="600"
+>
+  <p>
+    The PDF cannot be displayed in this browser.
+    <a href="{{ '/en/research/Abstract_%20Tim_Faverjon_2023_IC2S2_copenaghen.pdf' | relative_url }}">
+      Open the abstract
+    </a>
+  </p>
+</object>
 

@@ -8,7 +8,9 @@
 
 ### Présentation
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"> <iframe style="width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden" frameborder="0" type="text/html" src="https://www.dailymotion.com/embed/video/x8ptoab" width="100%" height="100%" allowfullscreen title="Dailymotion Video Player" > </iframe> </div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"> <iframe style="width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden" src="https://geo.dailymotion.com/player.html?video=x8ptoab" width="100%" height="100%" allow="autoplay; fullscreen; picture-in-picture; web-share" allowfullscreen title="Dailymotion Video Player"></iframe> </div>
+
+<p>Si la vidéo ne s'affiche pas, <a href="https://www.dailymotion.com/video/x8ptoab" target="_blank" rel="noopener noreferrer">regardez-la sur Dailymotion</a>.</p>
 
 ### Slides
 

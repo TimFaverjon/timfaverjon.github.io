@@ -2,7 +2,7 @@
 layout: default
 description: Contact
 title: Contact
-lang: "fr"
+lang: "en"
 is_contact: true
 ---
 

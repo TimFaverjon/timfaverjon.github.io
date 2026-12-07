@@ -17,11 +17,15 @@ lang: "fr"
 
 ## Publications et conférences
 
+Profil [Google Scholar](https://scholar.google.com/citations?user=ePtxuesAAAAJ&hl=en).
+
 ### Publications
 
-* Faverjon, T., Cointet, J.-P., & Ramaciotti, P. (2026). **How do Recommender Systems Learn Political Opinions? A Semi-Synthetic Step-by-Step Experiment.** [Lien](https://hal.science/hal-05188170)
+* Faverjon, T., Cointet, J. P., & Ramaciotti, P. (2026). **How do recommender systems learn political opinions? A semi-synthetic step-by-step experiment.** PLoS One, 21(5), e0349341. [Lien](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0349341)
 
 * Vendeville, A., Royo-Letelier, J., Cassells, D., Cointet, J.-P., Crépel, M., Faverjon, T., Lenoir, T., Mazoyer, B., Ooghe-Tabanou, B., Pournaki, A., Yamashita, H., & Ramaciotti, P. (2026). **Mapping the political landscape from data traces : Multidimensional opinions of users, politicians and media outlets on X.** Data in Brief, 65, 112615. [Lien](https://doi.org/10.1016/j.dib.2026.112615)
+
+* Morales, P. R., Cointet, J. P., & Faverjon, T. (2024). **Nos traces numériques au service de la régulation des plateformes.** Comprendre son temps, (2), 58-65. [Lien](https://hal.science/hal-04837623/)
 
 * Faverjon, T., & Ramaciotti, P. (2023). **Discovering ideological structures in representation learning spaces in recommender systems on social media data.** 2023 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining. [Lien](https://doi.org/10.1145/3625007.3627336)
 
